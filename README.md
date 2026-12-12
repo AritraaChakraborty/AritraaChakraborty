@@ -1,4 +1,4 @@
-<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" alt="Coding GIF"/>
+<img align="right" src="./f9sFEwJxJH.gif" width="300" alt="Coding Boy Animation"/>
 
 ## 🧑‍💻 About Me
 
