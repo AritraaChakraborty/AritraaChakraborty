@@ -36,6 +36,7 @@ class Aritraa:
 |---|---|
 | 🥈 **Code2Console *(Game Development Competition)* 2026** | **1st Runner-Up (2nd Place)** |
 | 🥈 **2nd SmartEarth 2026 Hackathon *(Nazarbayev University, Kazakhstan)* 2026** | **Top 100** |
+| 🥈 **Code Voyage 2026** | **Top 10** |
 | 🤖 **IIT Kharagpur Robotics Workshop** | Certified in **Robotics** |
 
 
