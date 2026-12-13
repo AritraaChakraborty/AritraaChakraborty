@@ -1,6 +1,6 @@
 
 ## 🧑‍💻 About Me
-<img align="right" src="./f9sFEwJxJH.gif" width="300" alt="Coding Boy Animation"/>
+<img align="right" src="./f9sFEwJxJH.svg" width="300" alt="Coding Boy Animation"/>
 
 > *"Engineering intelligent systems that solve real-world problems."*
 
