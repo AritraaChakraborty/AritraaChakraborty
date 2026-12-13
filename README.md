@@ -1,6 +1,6 @@
-<img align="right" src="./f9sFEwJxJH.gif" width="300" alt="Coding Boy Animation"/>
 
 ## 🧑‍💻 About Me
+<img align="right" src="./f9sFEwJxJH.gif" width="300" alt="Coding Boy Animation"/>
 
 > *"Engineering intelligent systems that solve real-world problems."*
 
@@ -11,8 +11,8 @@ class Aritraa:
     name        = "Aritraa Chakraborty"
     role        = ["AI/ML Engineer", "Computer Vision Researcher", "Full Stack Dev"]
     languages   = ["Python", "C++", "C", "JavaScript", "SQL", "MATLAB", "Bash"]
-    focus       = ["Deep Learning", "Medical Imaging", "RAG & LLMs", "FastAPI", "Cloud & MLOps"]
-    currently   = "Building local AI automation workflows & scalable ML pipelines"
+    focus       = ["Deep Learning", "RAG & LLMs", "FastAPI", "Cloud & MLOps"]
+    currently   = ["Building local AI automation workflows & scalable ML pipelines"]
 ```
 
 
@@ -35,6 +35,7 @@ class Aritraa:
 | 🏅 Recognition / Certification | 🎯 Details |
 |---|---|
 | 🥈 **Code2Console *(Game Development Competition)* 2026** | **1st Runner-Up (2nd Place)** |
+| 🥈 **2nd SmartEarth 2026 Hackathon *(Nazarbayev University, Kazakhstan)* 2026** | **Top 100** |
 | 🤖 **IIT Kharagpur Robotics Workshop** | Certified in **Robotics** |
 
 
